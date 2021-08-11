@@ -5,14 +5,17 @@ Locked and Loaded is a context expansion mod for the popular game Slay the Spire
 
 ## Added Content
 
-### Cards
+###Cards
 
 Firewall
-Type: Skill
-Rarity: Uncommon
-Cost: 1
-Effect: If the enemy intends to attack, apply 2(3) Lock-On and Channel 1 Awakening.
 
+Type: Skill
+
+Rarity: Uncommon
+
+Cost: 1
+
+Effect: If the enemy intends to attack, apply 2(3) Lock-On and Channel 1 Awakening.
 
 Multithreaded
 
@@ -64,7 +67,8 @@ Cost: 2 (1)
 
 Effect: Channel 1 Awakening.
 
-Relics
+###Relics
+
 Malefic Shard
 
 Rarity: Uncommon
@@ -84,7 +88,7 @@ Rarity: Common
 
 Effect: Apply 5(10) Lock-On.
 
-Orbs
+###Orbs
 Awakening
 
 Passive Effect: At the start of your turn, apply 1 Lock-On, Vulnerable and Weak to ALL enemies.
