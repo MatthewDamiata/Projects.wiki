@@ -8,13 +8,9 @@ Locked and Loaded is a context expansion mod for the popular game Slay the Spire
 ### Cards
 
 Firewall
-
 Type: Skill
-
 Rarity: Uncommon
-
 Cost: 1
-
 Effect: If the enemy intends to attack, apply 2(3) Lock-On and Channel 1 Awakening.
 
 Multithreaded
