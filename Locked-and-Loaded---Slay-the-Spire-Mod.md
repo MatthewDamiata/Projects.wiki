@@ -13,6 +13,7 @@ Rarity: Uncommon
 Cost: 1
 Effect: If the enemy intends to attack, apply 2(3) Lock-On and Channel 1 Awakening.
 
+
 Multithreaded
 
 Type: Skill
