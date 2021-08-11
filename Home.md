@@ -1,1 +1,1 @@
-Welcome to the Projects wiki!
+A home for more information about my most recent projects!
